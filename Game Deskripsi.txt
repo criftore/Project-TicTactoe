@@ -1,0 +1,43 @@
+permainan Tic Tac Toe
+
+Papan Permainan:
+	Berukuran 3x3, mempunyai 3 Rows dan 3 Coloms
+	Isi dari tiap rows dan coloms disebut Cell
+	Letak Cell [x]Row, [x]Column
+	Total ada 9 Cell di dalam papan permainan
+	Nilai Cell di awal permainan 0
+	
+Player :
+	Membutuhkan 2 player untuk memulai permainan
+	Setiap player membutuhkan identitas berupa Name untuk memulai permainan.
+	Player1 akan menerima Mark X
+	Player2 akan menerima Mark O
+
+
+Skor :
+	Permainan memiliki skor 0 di awal.
+	Total Seri = 0
+	Skor Player1 = 0
+	Skor Player2 = 0
+	Total Round = 1
+	Cell Value = 0
+	
+Game System :
+	Ketika permainan dimulai untuk pertama kali, reset semua skor menjadi 0 atau kembali ke skor awal
+	Permainan berjenis Turn Based, atau bergilir setiap Player.
+	Untuk Ronde Ganjil, Player1 akan memulai lebih dulu, dan untuk Ronde Genap, Player2 akan memulai lebih dulu.
+	Cell yang bernilai 0 bisa diberi Marking oleh para Player berupa (X / O)
+	Cell yang sudah diberi Marking berupa (X / O) tidak bisa diberi Marking oleh Player lainnya
+	Setiap End Round, system akan menambahkan salah satu skor permainan dan juga Total Round
+	Di End Round, Player bisa memutuskan untuk melanjutkan ke Next Round atau Stop Round.
+	Di Next Round, system akan menyimpan skor yang tercatat dan Total Round, serta mengembalikan semua Cell Value ke 0
+	Di Stop Round, system akan menampilkan Total Round, serta semua skor yang tercatat. Selanjutnya, system akan mereset semua Nilai skor, dan Total Round yang tercatat serta mengembalikan semua Cell Value ke 0.
+	
+Game Flow :
+	Player yang berhasil menyusun Marking (X / O) ke Cell secara Horizontal, Vertikal, atau Diagonal di dalam Papan, Maka Player tersebut akan dianggap sebagai pemenang
+	Player yang memenangkan pertandingan akan mendapatkan skor +1
+	Total Round akan terus bertambah +1 setiap Next Round di pilih di End Round
+	Bila setiap player gagal memenuhi syarat kemenangan, dan papan permainan telah penuh di Marking, maka permainan akan di anggap seri
+	Ketika permainan seri, Skor seri +1
+	End Round terjadi ketika salah satu Player menang, atau Seri
+	
